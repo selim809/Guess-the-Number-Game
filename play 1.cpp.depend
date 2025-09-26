@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758894360 source:c:\users\o-blue\downloads\telegram desktop\play 1.cpp\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+
